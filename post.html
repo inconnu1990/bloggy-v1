@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Article</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="topbar"> <div class="nav-container"> <div class="logo"> Mon<span class="logo-accent">Blog</span> </div>
+<nav class="main-nav">
+  <a href="index.html">Accueil</a>
+  <a href="blog.html">Blog</a>
+  <a href="dashboard.html">Dashboard</a>
+</nav>
+
+<a href="dashboard.html" class="cta-btn">ADMIN</a>
+
+</div> </header>
+<h1 id="postTitle"></h1>
+  <section id="postContent"></section>
+
+  <script>
+    const id = new URLSearchParams(window.location.search).get("id")
+    const posts = JSON.parse(localStorage.getItem("posts")) || []
+    const post = posts[id]
+
+    if (!post) {
+      document.getElementById("postContent").innerText = "Article introuvable"
+    } else {
+      document.getElementById("postTitle").innerText = post.title
+      document.getElementById("postContent").innerHTML = `
+        ${post.image ? `<img src="${post.image}" style="max-width:300px;">` : ""}
+        <p>${post.content}</p>
+        <small>${new Date(post.date).toLocaleDateString()}</small>
+      `
+    }
+  </script>
+</body>
+</html>

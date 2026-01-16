@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Pro Automation</title>
+
+<!-- SEO Placeholder -->
+<meta name="description" content="Blog professionnel sur la technologie et l'automatisation.">
+<meta name="keywords" content="blog, automation, SEO, technologie, notifications">
+
+<!-- Styles de base -->
+<style>
+  body { margin:0; font-family: Arial, sans-serif; line-height:1.6; background:#f5f5f5; }
+  header { background:#111; color:#fff; padding:20px; text-align:center; }
+  nav a { color:#fff; margin:0 15px; text-decoration:none; }
+  .container { max-width:1200px; margin:20px auto; padding:0 20px; }
+  .blog-post { background:#fff; padding:20px; margin-bottom:20px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+  .cta { background:#007BFF; color:#fff; border:none; padding:10px 20px; cursor:pointer; border-radius:5px; }
+  footer { text-align:center; padding:15px; background:#333; color:#fff; margin-top:40px; }
+  input, textarea { width:100%; padding:10px; margin-bottom:10px; border:1px solid #ccc; border-radius:5px; }
+  .dashboard { background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 5px rgba(0,0,0,0.1); margin-bottom:20px; }
+  .dashboard h2 { margin-top:0; }
+</style>
+
+<!-- Tracking Placeholder -->
+<script>
+  // Ici tu peux ajouter Google Analytics ou un autre tracking
+  console.log("Tracking script placeholder");
+</script>
+</head>
+<body>
+
+<header>
+  <h1>Blog Pro Automation</h1>
+  <nav>
+    <a href="#home">Accueil</a>
+    <a href="#blog">Blog</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <!-- Accueil -->
+  <section id="home">
+    <h2>Bienvenue sur notre blog</h2>
+    <p>Découvrez nos articles sur la technologie, l’automatisation et le marketing digital.</p>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>Derniers Articles</h2>
+    
+    <div class="blog-post">
+      <h3>Article Exemple 1</h3>
+      <p>Contenu de l’article exemple. Résumé ou introduction de l’article…</p>
+      <button class="cta">Lire la suite</button>
+    </div>
+
+    <div class="blog-post">
+      <h3>Article Exemple 2</h3>
+      <p>Contenu de l’article exemple. Résumé ou introduction de l’article…</p>
+      <button class="cta">Lire la suite</button>
+    </div>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="dashboard">
+    <h2>Dashboard Utilisateur</h2>
+    <div class="dashboard">
+      <h3>Statistiques</h3>
+      <p>Nombre d’articles publiés : <span id="articlesCount">2</span></p>
+      <p>Nombre d’abonnés : <span id="subscribersCount">0</span></p>
+    </div>
+    <div class="dashboard">
+      <h3>Gestion des articles</h3>
+      <p>Ajouter, modifier ou supprimer des articles (placeholder).</p>
+    </div>
+  </section>
+
+  <!-- Newsletter / Contact -->
+  <section id="contact">
+    <h2>Inscris-toi à notre newsletter</h2>
+    <p>Reçois un email à chaque nouvelle publication.</p>
+    <form id="newsletterForm">
+      <input type="email" id="email" placeholder="Ton email" required>
+      <button type="submit" class="cta">S’inscrire</button>
+    </form>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 Blog Pro Automation
+</footer>
+
+<!-- Script pour newsletter -->
+<script>
+  const form = document.getElementById("newsletterForm");
+  const subscribersCount = document.getElementById("subscribersCount");
+  let subscribers = 0;
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    const email = document.getElementById("email").value;
+    if(email) {
+      subscribers++;
+      subscribersCount.textContent = subscribers;
+      alert("Merci ! Vous recevrez des notifications pour les nouveaux articles.");
+      document.getElementById("email").value = "";
+      // Ici tu peux ajouter une API pour envoyer les emails réels (MailerLite, Sendinblue, etc.)
+    }
+  });
+</script>
+
+</body>
+</html>

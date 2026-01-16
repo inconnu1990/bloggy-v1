@@ -1,0 +1,141 @@
+body {
+margin: 0;
+font-family: system-ui, Arial;
+background: #0f172a;
+color: #e5e7eb;
+}
+
+header {
+background: #020617;
+padding: 16px;
+}
+
+h1, h2 {
+margin: 0 0 10px 0;
+}
+
+nav a {
+color: #93c5fd;
+margin-right: 12px;
+text-decoration: none;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+section {
+background: #020617;
+margin: 20px;
+padding: 20px;
+border-radius: 10px;
+}
+
+input, textarea {
+width: 100%;
+padding: 12px;
+margin: 8px 0;
+border-radius: 8px;
+border: none;
+background: #020617;
+color: white;
+outline: 1px solid #1e293b;
+}
+
+button {
+padding: 12px 18px;
+background: #2563eb;
+color: white;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+
+button:hover {
+background: #1d4ed8;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+th, td {
+padding: 10px;
+border-bottom: 1px solid #1e293b;
+}
+
+#g_id_signin {
+margin-top: 10px;
+}
+
+#loginBox {
+max-width: 400px;
+margin: 60px auto;
+text-align: center;
+}
+
+#dashboardContent {
+margin-top: 20px;
+}
+
+#userInfo {
+color: #93c5fd;
+margin-top: 5px;
+}
+.postItem {
+cursor: pointer;
+transition: transform 0.15s ease;
+}
+
+.postItem:hover {
+transform: scale(1.02);
+background: rgba(255,255,255,0.05);
+}
+.topbar {
+background: linear-gradient(to right, #020617, #020617);
+border-bottom: 1px solid #1e293b;
+}
+
+.nav-container {
+max-width: 1200px;
+margin: auto;
+padding: 14px 20px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.logo {
+font-size: 22px;
+font-weight: 700;
+color: white;
+}
+
+.logo-accent {
+color: #3b82f6;
+}
+
+.main-nav a {
+margin: 0 14px;
+text-decoration: none;
+color: #cbd5f5;
+font-weight: 500;
+}
+
+.main-nav a:hover {
+color: white;
+}
+
+.cta-btn {
+background: #2563eb;
+color: white;
+padding: 10px 16px;
+text-decoration: none;
+font-weight: 600;
+border-radius: 6px;
+}
+
+.cta-btn:hover {
+background: #1d4ed8;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon Blog Pro</title>
+  <meta name="description" content="Blog professionnel avec articles, newsletter et SEO">
+  <meta name="keywords" content="blog, articles, newsletter, tech">
+  <!-- Placeholder Google Analytics / Matomo -->
+  <!-- Colle ton script de tracking ici -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar"> <div class="nav-container"> <div class="logo"> Mon<span class="logo-accent">Blog</span> </div>
+<nav class="main-nav">
+  <a href="index.html">Accueil</a>
+  <a href="blog.html">Blog</a>
+  <a href="dashboard.html">Dashboard</a>
+</nav>
+
+<a href="dashboard.html" class="cta-btn">ADMIN</a>
+
+</div> </header>
+
+  <section id="latest-posts">
+    <h2>Derniers articles</h2>
+    <div id="latestList"></div>
+  </section>
+
+  <section id="newsletter">
+    <h2>Newsletter</h2>
+    <form id="newsletterForm">
+      <input type="email" id="emailInput" placeholder="Ton email" required>
+      <button type="submit">S’inscrire</button>
+      <p id="newsletterMsg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Mon Blog Pro</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

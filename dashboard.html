@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Admin</title>
+  <meta name="description" content="Gestion des articles et abonnés">
+  <meta name="keywords" content="admin, dashboard, blog">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+<header class="topbar"> <div class="nav-container"> <div class="logo"> Mon<span class="logo-accent">Blog</span> </div>
+<nav class="main-nav">
+  <a href="index.html">Accueil</a>
+  <a href="blog.html">Blog</a>
+  <a href="dashboard.html">Dashboard</a>
+</nav>
+<button id="logoutBtn">Se déconnecter</button>
+<a href="dashboard.html" class="cta-btn">ADMIN</a>
+
+</div> </header>
+
+<section id="loginBox">
+  <h2>Connexion requise</h2>
+  <p>Connecte-toi avec Google</p>
+  <div id="g_id_onload"
+       data-client_id="715900060698-tmktoogiigktha9frhnc8u0lp3sbuca2.apps.googleusercontent.com"
+       data-callback="handleGoogleLogin"
+       data-auto_prompt="false">
+  </div>
+  <div class="g_id_signin"
+       data-type="standard"
+       data-size="large"
+       data-theme="outline">
+  </div>
+</section>
+
+<div id="dashboardContent" style="display:none;">
+
+  <section>
+    <h2>Ajouter un article</h2>
+    <input type="text" id="titleInput" placeholder="Titre">
+    <textarea id="contentInput" rows="10" placeholder="Contenu long..."></textarea>
+    <input type="file" id="imageInput" accept="image/*">
+    <img id="imagePreview" style="max-width:200px;display:none;margin-top:10px;">
+    <button id="addPostBtn">Ajouter</button>
+  </section>
+
+  <section>
+    <h2>Articles</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Titre</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="postTable"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Abonnés</h2>
+    <p>Total: <span id="subCount">0</span></p>
+    <ul id="subList"></ul>
+  </section>
+
+  <section>
+    <h2>Stats</h2>
+    <canvas id="postChart"></canvas>
+    <canvas id="subChart"></canvas>
+  </section>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
